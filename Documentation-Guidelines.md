@@ -12,6 +12,7 @@
     * what a method is doing (and not how it is doing it)
 4. when adding a new package, create a ``package-info.java`` file inside the package and explain its role, what type of files should be put inside it
 5. before committing the code, javadoc generation must be checked (see below)
+6. complex algorithms must be documented
 
 ### Checking javadoc generation
 
