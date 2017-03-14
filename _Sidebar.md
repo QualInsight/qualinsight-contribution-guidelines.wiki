@@ -1,6 +1,6 @@
 ### Table of Content
 
-* [Contribution steps]()
+* [Contribution steps](https://github.com/QualInsight/qualinsight-developer-toolset/wiki/Contribution-Steps)
 * Guidelines
   * [Coding Guidelines]()
   * [Testing Guidelines]()
