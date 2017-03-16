@@ -3,7 +3,7 @@
 * [Contribution Process](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Contribution-Process)
 * Guidelines
   * Architecture
-  * [Development](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Coding-Guidelines)
+  * [Development](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Development-Guidelines)
   * Error Handling
   * Logging
   * [Documentation](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Documentation-Guidelines)
