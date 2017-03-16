@@ -1,4 +1,4 @@
-This wiki provides contribution guidelines for QualInsight Java projects development.
+This wiki provides contribution guidelines for QualInsight F/OSS Java projects development.
 
 The [contribution process](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Contribution-Process) provides an overview of the contribution process while guidelines pages provide more details about specific steps. These guidelines are meant to ensure that the quality of projects is correct, that the projects are maintainable and testable. By respecting them, contributors help future contributors to keep QualInsight F/OSS projects alive.
 
@@ -12,4 +12,4 @@ The [contribution process](https://github.com/QualInsight/qualinsight-contributi
 * [Commit Guidelines](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Commit-Guidelines)
 * [Pull Request Guidelines](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Pull-Request-Guidelines)
 
-Thanks in advance for your contribution and do not hesitate to create an issue if you have a question or improvement suggestions!
+Thanks in advance for your contribution and do not hesitate to create an issue if you have a question or an improvement suggestion!
