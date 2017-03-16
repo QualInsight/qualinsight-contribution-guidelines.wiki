@@ -1,5 +1,6 @@
 ### Table of Content
 
+* [Home](Home)
 * [Contribution Process](https://github.com/QualInsight/qualinsight-contribution-guidelines/wiki/Contribution-Process)
 * Guidelines
   * Architecture
