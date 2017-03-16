@@ -14,9 +14,9 @@
 5. before committing the code, javadoc generation must be checked (see below)
 6. complex algorithms must be documented
 
-### Checking javadoc generation
+### Testing javadoc generation
 
-Contributors need to know that all F/OSS QualInsight projects are published to Maven Central. As such, when releasing the project the Maven build won't pass if some Javadoc is missing. That's why we ask contributors to check if the Javadoc is complete. All QualInsight projects are configured in order to ease this task. All you have to do is to run the following command:
+Contributors need to know that all F/OSS QualInsight Java projects are published to Maven Central. As such, when releasing the project, the Maven build won't pass if some Javadoc is missing. That's why we ask contributors to test if Javadoc generation completes successfully prior to committing code. All QualInsight projects are configured in order to ease this task. All you have to do is to run the following command and read the logs:
 
 ```
 mvn javadoc:jar
